@@ -19,19 +19,3 @@ Let's create something amazing together!
     Portfolio Site
   </a>
 </p>
-
-
----
-
-### 📊 Wakatime stats
-
-<!--START_SECTION:waka-->
-
-```txt
-Total Time: 14 mins
-
-Other   2 hrs 10 mins         ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⣀⣀   89.86 %
-JSON    14 mins               ⣿⣿⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   10.14 %
-```
-
-<!--END_SECTION:waka-->
